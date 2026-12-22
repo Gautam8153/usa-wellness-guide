@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+Disallow: /manifest.json
+Sitemap: https://gautam8153.github.io/usa-wellness-guide/sitemap.xml
